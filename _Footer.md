@@ -1,0 +1,1 @@
+the wiki is discontinued
